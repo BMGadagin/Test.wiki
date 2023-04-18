@@ -8,6 +8,8 @@
 
 ![](https://tse2.mm.bing.net/th?id=OIP.5nrgbzU9gCh_GMof3tk18AHaE5&pid=Api&P=0)
 
+![](https://github.com/BMGadagin/Test/blob/main/Brainstorming.jpg?raw=true)
+
 
 
 
